@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity2"
+    android:orientation="vertical"
+  >
+   <LinearLayout
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+      android:orientation="horizontal">
+      <ImageView
+          android:layout_width="40dp"
+          android:layout_height="40dp"
+          android:src="@drawable/img6"
+          android:background="#CDDC39"
+          android:layout_margin="16dp"
+          />
+      <LinearLayout
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:orientation="vertical">
+         <TextView
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:text="Unblast"
+             android:textSize="15dp"
+             android:textStyle="bold"
+             android:layout_marginTop="16dp"/>
+         <LinearLayout
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2 hrs"
+                android:textStyle="bold"
+                />
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/baseline_share_location_24"
+                android:layout_marginStart="10dp"
+                />
+         </LinearLayout>
+
+      </LinearLayout>
+
+   </LinearLayout>
+ <TextView
+     android:layout_width="wrap_content"
+     android:layout_height="wrap_content"
+    android:text="Buckle up, because change is coming to wordPress"
+    android:layout_margin="8dp"
+    android:textSize="15dp"
+    android:textStyle="bold"/>
+
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+   android:text="http://unblast.com/color-schemes"
+   android:autoLink="all"
+   android:linksClickable="true"
+   android:textSize="15dp"
+   android:layout_marginStart="8dp"/>
+   <com.google.android.material.card.MaterialCardView
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_marginTop="16dp"
+      >
+      <ImageView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+
+          android:scaleType="fitXY"
+          android:src="@drawable/img3"/>
+   </com.google.android.material.card.MaterialCardView>
+   <LinearLayout
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+      android:orientation="horizontal">
+      <ImageView
+          android:layout_width="30dp"
+          android:layout_height="30dp"
+         android:src="@drawable/img7"
+         android:layout_margin="5dp"
+          />
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+         android:text="12"
+          android:layout_marginTop="10dp"/>
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+         android:text="1 Share"
+         android:layout_marginStart="230dp"
+         android:layout_marginTop="10dp"/>
+      <ImageView
+          android:layout_width="20dp"
+          android:layout_height="20dp"
+         android:src="@drawable/img6"
+          android:layout_margin="10dp"/>
+
+   </LinearLayout>
+   <LinearLayout
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+         >
+      <ImageView
+          android:layout_width="20dp"
+          android:layout_height="20dp"
+          android:src="@drawable/img8"
+
+          android:layout_marginStart="20dp"/>
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="Like"
+         android:layout_marginStart="4dp"
+          android:layout_marginTop="1dp"/>
+
+      <ImageView
+          android:layout_width="20dp"
+          android:layout_height="20dp"
+          android:src="@drawable/imge_comment"
+
+          android:layout_marginStart="80dp"
+         />
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="Comment"
+          android:layout_marginTop="1dp"
+          android:layout_marginStart="3dp"/>
+      <ImageView
+          android:layout_width="20dp"
+          android:layout_height="20dp"
+          android:src="@drawable/img9"
+
+          android:layout_marginStart="60dp"
+          android:layout_marginTop="3dp"/>
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="Share"
+          android:layout_marginStart="3dp"
+          android:layout_marginEnd="20dp"
+          android:layout_marginTop="2dp"
+          />
+
+   </LinearLayout>
+
+
+</LinearLayout>
